@@ -43,13 +43,13 @@
         color-mix(in srgb, #809DFD 60%, transparent),
         color-mix(in srgb, #809DFD 60%, transparent)
     ),
-    url(../images/bg-header.png);
+    url(../images/bg-header.webp);
     @supports (color: color-mix(in lab, red, red)) {
       --background-image-hero: linear-gradient(
         color-mix(in srgb, var(--color-blue) 60%, transparent),
         color-mix(in srgb, var(--color-blue) 60%, transparent)
     ),
-    url(../images/bg-header.png);
+    url(../images/bg-header.webp);
     }
   }
 }
