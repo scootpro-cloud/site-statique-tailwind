@@ -112,6 +112,90 @@
     .avantage-text li {
         @apply flex items-center gap-3 mb-4;
     }
+
+    /* A PROPOS */
+    .apropos {
+        @apply text-white max-w-2xl mx-auto lg:mx-0 lg:w-1/2;
+    }
+
+    .apropos p {
+        @apply mt-4 leading-relaxed;
+    }
+
+    .big-logo {
+        @apply flex items-center justify-center w-full max-w-2xl mx-auto p-10 bg-light border-2 border-light2 lg:mx-0 lg:w-1/2;
+    }
+
+    .big-logo img {
+        @apply w-full max-w-xs h-auto;
+    }
+
+    /* CONTACT */
+    .contact-form {
+        @apply flex flex-col gap-6 w-full max-w-4xl mx-auto;
+    }
+
+    .form-row {
+        @apply grid grid-cols-1 md:grid-cols-2 gap-6;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        @apply w-full bg-light2 border border-stroke px-4 py-3 text-white placeholder:text-white/70 outline-none focus:border-blue;
+    }
+
+    .message-box {
+        @apply min-h-40 resize-y;
+    }
+
+    .gradient-separator {
+        @apply h-2 bg-linear-to-r from-blue to-orange;
+    }
+
+    /* FOOTER */
+    footer {
+        @apply text-white p-10 lg:px-20;
+    }
+
+    .footer-top {
+        @apply flex flex-col items-center gap-10 text-center md:flex-row md:flex-wrap md:items-start md:justify-between md:text-left;
+    }
+
+    .footer-logo {
+        @apply w-48 h-auto;
+    }
+
+    .footer-top h4 {
+        @apply font-anton text-xl mb-3;
+    }
+
+    .footer-mentions p {
+        @apply leading-loose;
+    }
+
+    .footer-coords li {
+        @apply flex items-start gap-3 mb-3 text-left;
+    }
+
+    .footer-buttons {
+        @apply flex flex-wrap justify-center gap-5;
+    }
+
+    .ligne2 {
+        @apply h-0.5 my-8 bg-stroke;
+    }
+
+    .footer-bottom {
+        @apply flex flex-col items-center gap-5 md:flex-row md:justify-between;
+    }
+
+    .socials {
+        @apply flex items-center gap-4;
+    }
+
+    .socials img {
+        @apply w-7 h-auto;
+    }
 }
 
 @layer base {
